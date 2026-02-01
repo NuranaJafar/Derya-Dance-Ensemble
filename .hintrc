@@ -1,0 +1,27 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "axe/name-role-value": [
+      "default",
+      {
+        "link-name": "off",
+        "button-name": "off"
+      }
+    ],
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "backdrop-filter",
+          "hyphens",
+          "initial-letter"
+        ]
+      }
+    ],
+    "css-prefix-order": "off",
+    "button-type": "off",
+    "no-inline-styles": "off"
+  }
+}

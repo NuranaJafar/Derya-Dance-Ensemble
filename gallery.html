@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="az" data-theme="royal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qalereya | Dərya Rəqs Ansamblı</title>
+  <meta name="description" content="Dərya Rəqs Ansamblının çıxışlarından, tədbirlərdən və məşqlərdən fotoşəkillər." />
+  <link rel="stylesheet" href="css/gallery.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" aria-label="Əsas naviqasiya">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="Dərya Rəqs Ansamblı">
+        <div class="logo-container">
+          <div class="logo-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <span class="logo-text">Dərya</span>
+        </div>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html"><i class="fas fa-home"></i> Ana Səhifə</a></li>
+        <li><a href="about.html"><i class="fas fa-info-circle"></i> Haqqımızda</a></li>
+        <li><a href="members.html"><i class="fas fa-users"></i> Üzvlər</a></li>
+        <li><a href="gallery.html" class="active" aria-current="page"><i class="fas fa-images"></i> Qalereya</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope"></i> Əlaqə</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="navMenu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Foto Qalereya</h1>
+      <div class="hero-divider">
+        <div class="divider-line"></div>
+        <div class="divider-icon"><i class="fas fa-camera"></i></div>
+        <div class="divider-line"></div>
+      </div>
+      <p class="hero-subtitle">Səhnədəki Ən Gözəl Anlarımız</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="page-content">
+    <div class="container">
+      <!-- Gallery Introduction -->
+      <section class="gallery-intro">
+        <div class="section-header">
+          <h2><span class="title-decoration">❖</span> Anların Qalereyası <span class="title-decoration">❖</span></h2>
+          <div class="section-subtitle">Dərya Ansamblının unudulmaz səhnə anları</div>
+        </div>
+        <p class="intro-text">
+          Aşağıda Dərya Rəqs Ansamblının müxtəlif çıxışlarından, konsertlərindən, tədbirlərindən və məşqlərindən seçilmiş 
+          fotoşəkilləri görə bilərsiniz. Hər bir şəkil ansamblın tarixindəki spesifik bir anı əks etdirir.
+        </p>
+      </section>
+
+      <!-- Gallery Filters -->
+      <section class="gallery-filters">
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">Hamısı</button>
+          <button class="filter-btn" data-filter="performances">Çıxışlar</button>
+          <button class="filter-btn" data-filter="rehearsals">Məşqlər</button>
+          <button class="filter-btn" data-filter="events">Tədbirlər</button>
+          <button class="filter-btn" data-filter="backstage">Arxa Plan</button>
+          <button class="filter-btn" data-filter="awards">Mükafatlar</button>
+        </div>
+        
+        <div class="filter-stats">
+          <p><span id="photoCount">24</span> fotoşəkil</p>
+          <div class="view-options">
+            <button class="view-btn active" data-view="grid" title="Grid görünüşü">
+              <i class="fas fa-th"></i>
+            </button>
+            <button class="view-btn" data-view="masonry" title="Masonry görünüşü">
+              <i class="fas fa-th-large"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Grid -->
+      <section class="gallery-section">
+        <div class="gallery-grid" id="galleryGrid" data-view="grid">
+          <!-- Photo 1 -->
+          <div class="photo-card" data-category="performances">
+            <div class="photo-wrapper">
+              <img src="img/WhatsApp Image 2026-02-01 at 12.22.51.jpeg" 
+                   alt="Azərbaycan xalq rəqsi performansı" class="gallery-photo">
+              <div class="photo-overlay">
+                <div class="overlay-content">
+                  <h3>Süzən qızlar Rəqsi</h3>
+                  <p>2025-ci il Hope Art Contest yarışmasında "Süzən qızlar" rəqsinin ifası</p>
+                   <div class="photo-meta">
+                    <span><i class="far fa-calendar"></i> 11 Yanvar 2025</span>
+                  </div>
+                </div>
+                <button class="photo-expand" aria-label="Şəkili böyüt">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+            </div>
+            <div class="photo-info">
+              <h4>Ənənəvi Rəqs Performansı</h4>
+              <p>Azərbaycanın milli dəyərlərini əks etdirən rəqs kompozisiyası</p>
+            </div>
+          </div>
+
+          <!-- Photo 2 -->
+          <div class="photo-card" data-category="rehearsals">
+            <div class="photo-wrapper">
+              <img src="img/mesq.jpeg" 
+                   alt="Məşq otağında hazırlıq" class="gallery-photo">
+              <div class="photo-overlay">
+                <div class="overlay-content">
+                  <h3>Məşq Zamanı</h3>
+                  <p>Yeni rəqs kompozisiyasının hazırlanması</p>
+                  <div class="photo-meta">
+                    <span><i class="fas fa-map-marker-alt"></i> Açıq hava</span>
+                  </div>
+                </div>
+                <button class="photo-expand" aria-label="Şəkili böyüt">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+            </div>
+            <div class="photo-info">
+              <h4>Məşq Zamanı</h4>
+              <p>Yeni xoreoqrafiyanın məşq edilməsi</p>
+            </div>
+          </div>
+
+          <!-- Photo 4 -->
+          <div class="photo-card" data-category="events">
+            <div class="photo-wrapper">
+              <img src="img/konsert.jpeg" 
+                   alt="Konsert zamanı səhnə arxası" class="gallery-photo">
+              <div class="photo-overlay">
+                <div class="overlay-content">
+                  <h3>Konsert Hazırlığı</h3>
+                  <p>Böyük konsertdən əvvəl son hazırlıqlar</p>
+                  <div class="photo-meta">
+                    <span><i class="far fa-calendar"></i> 5 Aprel 2024</span>
+                  </div>
+                </div>
+                <button class="photo-expand" aria-label="Şəkili böyüt">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+            </div>
+            <div class="photo-info">
+              <h4>Konsert Tədbiri</h4>
+              <p>İlin ən böyük konsert tədbirinə hazırlıq</p>
+            </div>
+          </div>
+
+          <!-- Photo 5 -->
+          <div class="photo-card" data-category="backstage">
+            <div class="photo-wrapper">
+              <img src="img/sehnearxasi.jpeg" 
+                   alt="Səhnə arxası hazırlıq" class="gallery-photo">
+              <div class="photo-overlay">
+                <div class="overlay-content">
+                  <h3>Səhnə Arxası</h3>
+                  <p>Çıxışdan əvvəl kostyum və makiyaj hazırlığı</p>
+                  <div class="photo-meta">
+                    <span><i class="far fa-calendar"></i> 11 Yanvar 2025</span>
+                  </div>
+                </div>
+                <button class="photo-expand" aria-label="Şəkili böyüt">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+            </div>
+            <div class="photo-info">
+              <h4>Səhnə Arxası Anlar</h4>
+              <p>Çıxışdan əvvəlki hazırlıq mərhələləri</p>
+            </div>
+          </div>
+
+          <!-- Photo 6 -->
+          <div class="photo-card" data-category="awards">
+            <div class="photo-wrapper">
+              <img src="img/mükafat.jpeg" 
+                   alt="Mükafat təqdimat mərasimi" class="gallery-photo">
+              <div class="photo-overlay">
+                <div class="overlay-content">
+                  <h3>Mükafat Təqdimatı</h3>
+                  <p>"Arts Olimpia"  Yarışmasında 1-ci yer mükafatının təqdimatı</p>
+                  <div class="photo-meta">
+                    <span><i class="far fa-calendar"></i> 4 May 2025</span>
+                  </div>
+                </div>
+                <button class="photo-expand" aria-label="Şəkili böyüt">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+            </div>
+            <div class="photo-info">
+              <h4>Mükafat Təqdimatı</h4>
+              <p>"Arts Olimpia"  Yarışmasında 1-ci yer mükafatının təqdimatı</p>
+            </div>
+          </div>
+
+          <!-- Photo 7 -->
+          <div class="photo-card" data-category="performances">
+            <div class="photo-wrapper">
+              <img src="img/ispan.jpeg" 
+                   alt="Müasir rəqs kompozisiyası" class="gallery-photo">
+              <div class="photo-overlay">
+                <div class="overlay-content">
+                  <h3>Müasir Rəqs</h3>
+                  <p>"İspan Rəqsi" adlı müasir rəqs kompozisiyası</p>
+                  <div class="photo-meta">
+                    <span><i class="far fa-calendar"></i> 8 İyul 2024</span>
+                    <span><i class="fas fa-map-marker-alt"></i> Müasir İncəsənət Mərkəzi</span>
+                  </div>
+                </div>
+                <button class="photo-expand" aria-label="Şəkili böyüt">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+            </div>
+            <div class="photo-info">
+              <h4>Müasir Rəqs Performansı</h4>
+              <p>ARB Günəş televiziya kanalında çəkiliş zamanı</p>
+            </div>
+          </div>
+
+          <!-- Photo 8 -->
+          <div class="photo-card" data-category="rehearsals">
+            <div class="photo-wrapper">
+              <img src="img/mesqq.jpg" 
+                   alt="Qrup məşqi zamanı" class="gallery-photo">
+              <div class="photo-overlay">
+                <div class="overlay-content">
+                  <h3>Qrup Məşqi</h3>
+                  <p>Yeni üzvlərlə birlikdə məşq prosesi</p>
+                </div>
+                <button class="photo-expand" aria-label="Şəkili böyüt">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+            </div>
+            <div class="photo-info">
+              <h4>Komanda Məşqləri</h4>
+              <p>Yeni rəqqasların qrupa inteqrasiyası</p>
+            </div>
+          </div>
+
+          <!-- Photo 11 -->
+          <div class="photo-card" data-category="awards">
+            <div class="photo-wrapper">
+              <img src="img/novruz.jpg" 
+                   alt="Festival mükafatı" class="gallery-photo">
+              <div class="photo-overlay">
+                <div class="overlay-content">
+                  <h3>Novruz Bayramı</h3>
+                  <p>Novruz Bayramı şənliyində mükafatlandırma</p>
+                  <div class="photo-meta">
+                    <span><i class="far fa-calendar"></i> 21 Mart 2025</span>
+                    <span><i class="fas fa-map-marker-alt"></i> Bakı Azərbaycan</span>
+                  </div>
+                </div>
+                <button class="photo-expand" aria-label="Şəkili böyüt">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+            </div>
+            <div class="photo-info">
+              <h4>Novruz Bayramı</h4>
+              <p>Novruz Bayramı şənliyində Ansambl üzvlərinin mükafatlandırılması</p>
+            </div>
+          </div>
+
+          <!-- Photo 12 -->
+          <div class="photo-card" data-category="performances">
+            <div class="photo-wrapper">
+              <img src="img/yeniil.jpg" 
+                   alt="Yeni il konserti" class="gallery-photo">
+              <div class="photo-overlay">
+                <div class="overlay-content">
+                  <h3>Yeni İl Konserti</h3>
+                  <p>Yeni ilə həsr olunmuş xüsusi konsert proqramı</p>
+                  <div class="photo-meta">
+                    <span><i class="far fa-calendar"></i> 28 Dekabr 2025</span>
+                    <span><i class="fas fa-map-marker-alt"></i> Açıq Hava Konserti</span>
+                  </div>
+                </div>
+                <button class="photo-expand" aria-label="Şəkili böyüt">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+            </div>
+            <div class="photo-info">
+              <h4>Yeni İl Tədbiri</h4>
+              <p>Yeni il bayramına həsr olunmuş xüsusi performans</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Load More Button -->
+        <div class="load-more-container">
+          <button class="load-more-btn" id="loadMore">
+            <i class="fas fa-plus"></i> Daha Çox Foto
+          </button>
+        </div>
+      </section>
+
+      <!-- Photo Modal -->
+      <div class="photo-modal" id="photoModal">
+        <div class="modal-content">
+          <button class="modal-close" id="modalClose">
+            <i class="fas fa-times"></i>
+          </button>
+          <div class="modal-body">
+            <div class="modal-image-container">
+              <img id="modalImage" src="" alt="">
+              <button class="modal-nav prev" id="prevPhoto">
+                <i class="fas fa-chevron-left"></i>
+              </button>
+              <button class="modal-nav next" id="nextPhoto">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+            <div class="modal-info">
+              <h3 id="modalTitle"></h3>
+              <p id="modalDescription"></p>
+              <div class="modal-meta" id="modalMeta"></div>
+              <div class="modal-category">
+                <span class="category-badge" id="modalCategory"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video Gallery -->
+      <section class="video-section">
+        <div class="section-header">
+          <h2><span class="title-decoration">❖</span> Video Qalereya <span class="title-decoration">❖</span></h2>
+          <div class="section-subtitle">Ansamblın çıxışlarından video kliplər</div>
+        </div>
+        
+        <div class="video-grid">
+          <div class="video-card">
+            <div class="video-wrapper">
+              <div class="video-placeholder">
+                <i class="fas fa-play"></i>
+                <p>Çıxış Videosu</p>
+              </div>
+              <div class="video-overlay">
+                <h3>Azərbaycan Rəqsləri</h3>
+                <p>Üzüm, Yallı, Turacı rəqslərinin ifası</p>
+              </div>
+            </div>
+            <div class="video-info">
+              <h4>Milli Rəqslər Toplusu</h4>
+              <p>3 dəqiqə 45 saniyə</p>
+            </div>
+          </div>
+          
+          <div class="video-card">
+            <div class="video-wrapper">
+              <div class="video-placeholder">
+                <i class="fas fa-play"></i>
+                <p>Çıxış Videosu</p>
+              </div>
+              <div class="video-overlay">
+                <h3>Beynəlxalq Festival</h3>
+                <p>İspan və Hind rəqslərinin ifası</p>
+              </div>
+            </div>
+            <div class="video-info">
+              <h4>Beynəlxalq Rəqs Performansı</h4>
+              <p>4 dəqiqə 20 saniyə</p>
+            </div>
+          </div>
+          
+          <div class="video-card">
+            <div class="video-wrapper">
+              <div class="video-placeholder">
+                <i class="fas fa-play"></i>
+                <p>Sənədli Film</p>
+              </div>
+              <div class="video-overlay">
+                <h3>Dərya: Sənətin Dəryası</h3>
+                <p>Ansamblın yaradılma tarixi və missiyası</p>
+              </div>
+            </div>
+            <div class="video-info">
+              <h4>Ansambl Haqqında Sənədli Film</h4>
+              <p>15 dəqiqə 30 saniyə</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-cta">
+          <p>Daha çox video izləmək üçün YouTube kanalımıza daxil olun</p>
+          <a href="#" class="youtube-btn">
+            <i class="fab fa-youtube"></i> YouTube Kanalımız
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <div class="footer-logo-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <div class="footer-logo-text">
+            <div class="footer-logo-name">Dərya</div>
+            <div class="footer-logo-subtitle">Rəqs Ansamblı</div>
+          </div>
+        </div>
+        <div class="footer-copyright">
+          &copy; 2026 Dərya Rəqs Ansamblı. Bütün hüquqlar qorunur.
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+ 
+</body>
+</html>
